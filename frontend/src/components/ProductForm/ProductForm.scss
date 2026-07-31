@@ -1,0 +1,53 @@
+@use '../../styles/variables' as *;
+
+.product-form {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-xs;
+
+    span {
+      font-size: 0.85rem;
+      color: $color-text-muted;
+    }
+
+    input {
+      padding: $spacing-sm $spacing-md;
+      background: $color-surface-muted;
+      border: 1px solid $color-border;
+      border-radius: $radius-sm;
+      color: $color-text;
+
+      &:focus {
+        outline: none;
+        border-color: $color-primary;
+      }
+    }
+  }
+
+  &__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: $spacing-md;
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: $spacing-sm;
+    margin-top: $spacing-sm;
+  }
+
+  &__error {
+    padding: $spacing-sm $spacing-md;
+    background: rgba(239, 68, 68, 0.12);
+    border: 1px solid rgba(239, 68, 68, 0.4);
+    border-radius: $radius-sm;
+    color: $color-danger;
+    font-size: 0.9rem;
+  }
+}

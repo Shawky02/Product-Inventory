@@ -1,0 +1,51 @@
+@use '../../styles/variables' as *;
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.7);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-md;
+  z-index: 50;
+}
+
+.modal {
+  width: 100%;
+  max-width: 460px;
+  background: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-elevated;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: $spacing-md $spacing-lg;
+    border-bottom: 1px solid $color-border;
+  }
+
+  &__title {
+    font-size: 1.15rem;
+    font-weight: 600;
+  }
+
+  &__close {
+    background: transparent;
+    color: $color-text-muted;
+    font-size: 1.6rem;
+    line-height: 1;
+    padding: 0 $spacing-xs;
+
+    &:hover {
+      color: $color-text;
+    }
+  }
+
+  &__body {
+    padding: $spacing-lg;
+  }
+}

@@ -1,0 +1,73 @@
+@use 'sass:color';
+@use './variables' as *;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at top, color.adjust($color-background, $lightness: 6%), $color-background 55%);
+  color: $color-text;
+  line-height: 1.5;
+}
+
+button {
+  cursor: pointer;
+  font: inherit;
+  border: none;
+  border-radius: $radius-sm;
+  transition: background-color 0.15s ease, opacity 0.15s ease;
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+
+input,
+select {
+  font: inherit;
+}
+
+.button {
+  padding: $spacing-sm $spacing-md;
+  font-weight: 600;
+  color: $color-text;
+
+  &--primary {
+    background: $color-primary;
+    color: #fff;
+
+    &:hover:not(:disabled) {
+      background: $color-primary-hover;
+    }
+  }
+
+  &--ghost {
+    background: transparent;
+    border: 1px solid $color-border;
+
+    &:hover:not(:disabled) {
+      background: $color-surface-muted;
+    }
+  }
+
+  &--danger {
+    background: transparent;
+    color: $color-danger;
+    border: 1px solid transparent;
+
+    &:hover:not(:disabled) {
+      background: rgba(239, 68, 68, 0.12);
+    }
+  }
+}

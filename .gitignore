@@ -1,0 +1,23 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+*.user
+
+# SQLite databases (created at runtime)
+*.db
+*.db-shm
+*.db-wal
+
+# Local end-to-end / scratch files
+_*.json
+_*.mjs
+
+# Node / frontend
+node_modules/
+dist/
+frontend/dist/
+
+# IDE
+.vs/
+.idea/
+*.suo

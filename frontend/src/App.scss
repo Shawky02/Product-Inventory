@@ -1,0 +1,70 @@
+@use './styles/variables' as *;
+
+.app {
+  min-height: 100%;
+  padding: $spacing-xl $spacing-md;
+
+  &__container {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  &__header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: $spacing-md;
+    margin-bottom: $spacing-lg;
+  }
+
+  &__title {
+    font-size: 1.9rem;
+    font-weight: 700;
+  }
+
+  &__subtitle {
+    color: $color-text-muted;
+    margin-top: $spacing-xs;
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+  }
+
+  &__user {
+    color: $color-text-muted;
+    font-size: 0.9rem;
+    margin-right: $spacing-xs;
+  }
+
+  &__notice {
+    margin-bottom: $spacing-md;
+    padding: $spacing-sm $spacing-md;
+    background: rgba(99, 102, 241, 0.12);
+    border: 1px solid rgba(99, 102, 241, 0.35);
+    border-radius: $radius-sm;
+    color: $color-text-muted;
+    font-size: 0.9rem;
+  }
+
+  &__panel {
+    background: $color-surface;
+    border: 1px solid $color-border;
+    border-radius: $radius-lg;
+    box-shadow: $shadow-elevated;
+    overflow: hidden;
+  }
+
+  &__status {
+    padding: $spacing-xl;
+    text-align: center;
+    color: $color-text-muted;
+
+    &--error {
+      color: $color-danger;
+    }
+  }
+}
