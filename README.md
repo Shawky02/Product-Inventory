@@ -88,6 +88,17 @@ Controller  →  Service (IProductService)  →  Repository (IProductRepository)
 - [.NET SDK 8.0+](https://dotnet.microsoft.com/download)
 - [Node.js 18+](https://nodejs.org/)
 
+## Running tests
+
+Unit tests live in `tests/LuftBorn.Application.Tests` and cover the core
+`ProductService` rules (duplicate names, category get-or-create/reactivation,
+soft delete, not-found). Fakes are hand-rolled in-memory repositories — no
+mocking library.
+
+```bash
+dotnet test
+```
+
 ## Running the app
 
 Three processes run side by side. Start each in its own terminal.
